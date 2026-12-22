@@ -1,5 +1,14 @@
 # EV-charging-station-
 EV charging station Cluster 
+
+Introduction:
+
+EV Charging Station Clustering is a project that focuses on analyzing electric vehicle charging station data. It helps to understand the distribution, availability, and charging capacity of different stations. By analyzing important details such as location, charging power, and station usage, the project groups similar charging stations based on their characteristics. This helps in understanding charging station patterns and supports better planning and management of EV charging infrastructure.
+
+Overall Objective:
+
+The main objective of this project is to analyze and group EV charging stations based on their similarities, such as location, charging capacity, and usage. It aims to identify patterns in charging station data and support efficient planning, management, and utilization of EV charging facilities.
+project kaggle link : https://www.kaggle.com/code/apkrishnakumar/ev-charging-station
   # import libraries 
 import numpy as np
 import pandas as pd
