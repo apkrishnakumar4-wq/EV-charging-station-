@@ -1,0 +1,27 @@
+Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+
+Requirements
+
+* pandas
+* numpy
+* matplotlib
+* seaborn
+* scikit-learn
+
+Tools Used
+
+* Google Kaggle Notebook
+* Python 3
+
+Output
+
+* EV Charging Station Data Analysis
+* Charging Station Clusters Visualization
+* Graphical Results
